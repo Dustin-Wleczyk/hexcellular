@@ -1,0 +1,14 @@
+[
+  {
+    "scope": "pinned-base",
+    "coordinate": "at.petrak.hexcasting:hexcasting:1.0.0-dev.551b2deca384",
+    "path": "at/petrak/hexcasting/hexcasting/1.0.0-dev.551b2deca384/hexcasting-1.0.0-dev.551b2deca384.jar",
+    "sha256": "551b2deca384a831e313b2edeb4b32c225855ae9ed24adde4951932311bdc91f"
+  },
+  {
+    "scope": "pinned-base",
+    "coordinate": "at.petrak.hexcasting:hexcasting:1.0.0-dev.551b2deca384",
+    "path": "at/petrak/hexcasting/hexcasting/1.0.0-dev.551b2deca384/hexcasting-1.0.0-dev.551b2deca384.pom",
+    "sha256": "0c715be5e90ca42a64c26230c53e548bbabe56832ed2cfca5aea934956088dba"
+  }
+]

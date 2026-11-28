@@ -1,0 +1,116 @@
+{
+  "category": "hexcasting:patterns",
+  "condition": {
+    "advancement": "hexcasting:root",
+    "flag": "",
+    "type": "hexcasting:guide_visibility"
+  },
+  "hide_while_locked": false,
+  "icon": {
+    "id": "minecraft:observer"
+  },
+  "id": "hexcasting:patterns/hexcellular_properties",
+  "name": "hexcellular.page.properties.title",
+  "pages": [
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_0",
+      "text": "guide.hexcellular.properties.0.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_1",
+      "text": "guide.hexcellular.properties.1.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexcellular:create_property",
+      "input": "",
+      "op_id": "hexcellular:create_property",
+      "output": "guide.hexcellular.properties.2.output",
+      "text": "guide.hexcellular.properties.2.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_3",
+      "text": "guide.hexcellular.properties.3.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexcellular:observe_property",
+      "input": "guide.hexcellular.properties.4.input",
+      "op_id": "hexcellular:observe_property",
+      "output": "guide.hexcellular.properties.4.output",
+      "text": "guide.hexcellular.properties.4.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexcellular:set_property",
+      "input": "guide.hexcellular.properties.5.input",
+      "op_id": "hexcellular:set_property",
+      "output": "",
+      "text": "guide.hexcellular.properties.5.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_6",
+      "text": "guide.hexcellular.properties.6.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexcellular:readonly_property",
+      "input": "guide.hexcellular.properties.7.input",
+      "op_id": "hexcellular:readonly_property",
+      "output": "guide.hexcellular.properties.7.output",
+      "text": "guide.hexcellular.properties.7.text",
+      "type": "hexcasting:pattern"
+    }
+  ],
+  "sort_number": 30,
+  "type": "modonomicon:content",
+  "x": 0,
+  "y": 0
+}

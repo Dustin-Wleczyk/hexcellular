@@ -1,0 +1,13 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT"
+[[mods]]
+modId="hexcellular_acceptance"
+version="1"
+displayName="Disposable Hexcellular Acceptance Fixture"
+[[dependencies.hexcellular_acceptance]]
+modId="hexcellular"
+type="required"
+versionRange="[1.1.1,)"
+ordering="AFTER"
+side="BOTH"

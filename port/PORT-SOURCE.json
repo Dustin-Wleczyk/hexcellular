@@ -1,0 +1,17 @@
+{
+  "upstream": "https://github.com/miyucomics/hexcellular.git",
+  "pinned_revision": "a5d5f63575fde1bf38bb272b61f71f30d063c872",
+  "original_notice_files": {
+    "LICENSE": "ce9e02dfc935308fbf95a8caffae78e630f345c00fedd7c0a3ed3783bee8f5aa"
+  },
+  "target": {
+    "minecraft": "26.3",
+    "neoforge": "26.3.0.98",
+    "java": 25
+  },
+  "reference_rc3_jar": "hexcellular-1.1.1+26.3.1.dev.sha256-a35fadc86246.jar",
+  "reference_rc3_sha256": "a35fadc8624626bd090c9300bf09477414f1ff9fd3bf4a799b14df79a172cca0",
+  "upstream_author_attribution": "Miyu (2026)",
+  "locked_input_manifest": "dependency-lock.json",
+  "additional_packaged_notices": []
+}

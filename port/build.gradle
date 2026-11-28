@@ -1,0 +1,18 @@
+plugins { id 'hex.acceptance' }
+version='1.1.1+26.3.1'
+
+neoForge.runs {
+ acceptanceClient {
+  client()
+  loadedMods = []
+  gameDirectory = layout.buildDirectory.dir('acceptance-client')
+  jvmArgument '-XstartOnFirstThread'
+ }
+}
+tasks.register('stageClient', Copy) {
+ from tasks.named('jar')
+ into layout.buildDirectory.dir('acceptance-client/mods')
+}
+tasks.named('runAcceptanceClient') { dependsOn 'stageClient' }
+
+apply from: rootProject.file('gradle/guide-overlay.gradle')
