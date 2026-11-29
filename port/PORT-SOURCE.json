@@ -9,6 +9,7 @@
     "neoforge": "26.3.0.98",
     "java": 25
   },
+  "neoforge_compatibility": "[26.3.0.98,26.3.0.102]",
   "reference_rc3_jar": "hexcellular-1.1.1+26.3.1.dev.sha256-a35fadc86246.jar",
   "reference_rc3_sha256": "a35fadc8624626bd090c9300bf09477414f1ff9fd3bf4a799b14df79a172cca0",
   "upstream_author_attribution": "Miyu (2026)",

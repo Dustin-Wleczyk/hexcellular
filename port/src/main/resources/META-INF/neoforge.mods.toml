@@ -10,7 +10,7 @@ description='''Property iotas for storage, state keeping, and syncing. NeoForge 
 [[dependencies.hexcellular]]
 modId="neoforge"
 type="required"
-versionRange="[26.3.0.98]"
+versionRange="[26.3.0.98,26.3.0.102]"
 ordering="NONE"
 side="BOTH"
 [[dependencies.hexcellular]]
